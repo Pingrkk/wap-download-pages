@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="th">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wap Download คลังโปรแกรมและซอฟต์แวร์ ดาวน์โหลดง่าย ใช้งานสะดวก">
+  <title>Wap Download | คลังโปรแกรม</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="brand-mark">W</span><span>Wap <b>Download</b><small>คลังโปรแกรมออนไลน์</small></span></a>
+    <nav><a class="active" href="#home">หน้าแรก</a><a href="#library">คลังโปรแกรม</a><a href="#about">เกี่ยวกับเรา</a></nav>
+    <a class="nav-cta" href="#library">เลือกโปรแกรม <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> ศูนย์รวมโปรแกรมและซอฟต์แวร์</div>
+        <h1>ค้นหาโปรแกรมที่ใช่<br><em>ดาวน์โหลดได้ง่าย ๆ</em></h1>
+        <p>รวบรวมโปรแกรมที่น่าสนใจ พร้อมรายละเอียดและลิงก์ดาวน์โหลดไว้ในที่เดียว</p>
+        <a class="primary-btn" href="#library">เลือกดูโปรแกรม <span>↓</span></a>
+        <div class="hero-note"><span>✓</span> ใช้งานง่าย <span>✓</span> รองรับทุกอุปกรณ์</div>
+      </div>
+      <div class="hero-art" aria-label="ภาพประกอบคลังโปรแกรม">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="app-window">
+          <div class="window-head"><i></i><i></i><i></i><span>คลังโปรแกรม</span></div>
+          <div class="window-body"><div class="big-icon">W</div><div class="fake-lines"><b></b><i></i><i></i></div>
+            <div class="mini-grid"><span>▣</span><span>◈</span><span>⌘</span><span>◉</span></div>
+            <div class="download-strip">↓ พร้อมดาวน์โหลด</div>
+          </div>
+        </div>
+        <div class="float-tag tag-top">✦ โปรแกรมแนะนำ</div><div class="float-tag tag-bottom">ดาวน์โหลดสะดวก</div>
+      </div>
+    </section>
+
+    <section class="library section-wrap" id="library">
+      <div class="section-heading"><div><div class="eyebrow">เลือกสิ่งที่ต้องการ</div><h2>คลังโปรแกรม</h2><p>ค้นหาและเลือกดูโปรแกรมตามหมวดหมู่</p></div><div class="result-count" id="resultCount">กำลังโหลดรายการ...</div></div>
+      <div class="toolbar">
+        <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="ค้นหาชื่อโปรแกรม หรือรายละเอียด..." aria-label="ค้นหาโปรแกรม"></label>
+        <select id="categorySelect" aria-label="เลือกหมวดหมู่"><option value="ทั้งหมด">ทุกหมวดหมู่</option></select>
+      </div>
+      <div class="category-pills" id="categoryPills"></div>
+      <div class="software-grid" id="softwareGrid"><div class="loading">กำลังโหลดรายการโปรแกรม...</div></div>
+      <div class="empty-state" id="emptyState" hidden><div>⌕</div><h3>ไม่พบโปรแกรมที่ค้นหา</h3><p>ลองเปลี่ยนคำค้นหาหรือเลือกหมวดหมู่อื่น</p></div>
+    </section>
+
+    <section class="about section-wrap" id="about"><div class="about-icon">W</div><div><div class="eyebrow">เกี่ยวกับเว็บไซต์</div><h2>Wap Download</h2><p>พื้นที่รวบรวมโปรแกรมและซอฟต์แวร์ เพื่อให้ค้นหาข้อมูลและเข้าถึงหน้าดาวน์โหลดได้สะดวก โปรดตรวจสอบรายละเอียดและเงื่อนไขการใช้งานจากผู้พัฒนาโปรแกรมก่อนติดตั้ง</p></div></section>
+  </main>
+  <footer><a class="brand footer-brand" href="#home"><span class="brand-mark">W</span><span>Wap <b>Download</b></span></a><span>© <span id="year"></span> Wap Download</span><a href="#home">กลับด้านบน ↑</a></footer>
+  <script src="script.js"></script>
+</body>
+</html>
